@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    .hidden {
+      display: none;
+    }
+    .box {
+      width: 200px;
+      height: 100px;
+      background: lightblue;
+      margin-top: 10px;
+      text-align: center;
+      line-height: 100px;
+    }
+  </style>
+</head>
+<body>
+
+<button id="btn">Show / Hide</button>
+<div id="box" class="box">Hello Box</div>
+
+<script>
+  const btn = document.getElementById("btn");
+  const box = document.getElementById("box");
+
+  btn.addEventListener("click", () => {
+    box.classList.toggle("hidden");
+  });
+</script>
+
+</body>
+</html>

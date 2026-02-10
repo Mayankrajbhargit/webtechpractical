@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CSS Selectors Example</title>
+<style>
+  /* Universal selector */
+  * {
+    font-family: Verdana, sans-serif;
+  }
+/* ID selector */
+  #header {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+  }
+/* Class selector */
+  .highlight {
+    color: red;
+    font-weight: bold;
+  }
+/* Descendant selector */
+  div p {
+    color: blue;
+  }
+/* Group selector */
+  h2, h3 {
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+  <div id="header">
+    <h2>Selectors Demo</h2>
+  </div>
+<div>
+    <p>This paragraph is styled using a descendant selector.</p>
+    <p class="highlight">This one uses a class selector.</p>
+  </div>
+ <h3>Grouped Selector Example</h3>
+  </body>
+</html>

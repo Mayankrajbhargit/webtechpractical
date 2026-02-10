@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<button id="add">Add Item</button>
+<button id="remove">Remove Item</button>
+
+<ul id="list"></ul>
+
+<script>
+  const addBtn = document.getElementById("add");
+  const removeBtn = document.getElementById("remove");
+  const list = document.getElementById("list");
+
+  let count = 1;
+
+  addBtn.addEventListener("click", () => {
+    const li = document.createElement("li");
+    li.textContent = "Item " + count;
+    list.appendChild(li);
+    count++;
+  });
+
+  removeBtn.addEventListener("click", () => {
+    if (list.lastChild) {
+      list.removeChild(list.lastChild);
+    }
+  });
+</script>
+
+</body>
+</html>

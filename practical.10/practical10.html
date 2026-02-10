@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Div and Span Example</title>
+<style>
+  .header {
+    background-color: #2196F3;
+    color: white;
+    text-align: center;
+    padding: 15px;
+  }
+.content {
+    display: flex;
+    padding: 20px;
+  }
+.sidebar {
+    width: 30%;
+    background-color: #f4f4f4;
+    padding: 10px;
+  }
+ .main {
+    width: 70%;
+    padding: 10px;
+  }
+ .highlight {
+    color: #E91E63;
+    font-weight: bold;
+  }
+ .footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px;
+  }
+</style>
+</head>
+<body>
+ <div class="header">
+    <h1>Website Layout using Div and Span</h1>
+  </div>
+<div class="content">
+    <div class="sidebar">
+      <h3>Sidebar</h3>
+      <p>Navigation links go here.</p>
+    </div>
+    <div class="main">
+      <h2>Main Content</h2>
+      <p>This is the main section with a <span class="highlight">highlighted</span> word using a span element.</p>
+    </div>
+  </div>
+ <div class="footer">
+    <p>&copy; 2025 My Website</p>
+  </div>
+</body>
+</html>

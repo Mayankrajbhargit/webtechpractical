@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Validation with JavaScript</title>
+
+    <script>
+        // Live validation using oninput
+        function liveCheck() {
+            let username = document.getElementById("username").value;
+            let display = document.getElementById("liveFeedback");
+
+            if (username.length < 3) {
+                display.innerHTML = "Username must be at least 3 characters!";
+                display.style.color = "red";
+            } else {
+                display.innerHTML = "Looks good!";
+                display.style.color = "green";
+            }
+        }
+
+        // Full form validation using onsubmit
+        function validateForm(event) {
+            event.preventDefault();  // stop form from submitting
+
+            let username = document.getElementById("username").value;
+            let email = document.getElementById("email").value;
+
+            if (username.trim().length < 3) {
+                alert("Username must be at least 3 characters.");
+                return false;
+            }
+// Simple email format check
+            if (!email.includes("@") || !email.includes(".")) {
+                alert("Please enter a valid email address.");
+                return false;
+            }
+alert("Form submitted successfully!");
+            return true;
+        }
+    </script>
+</head>
+<body>
+<h2>JavaScript Form Validation (onsubmit + oninput)</h2>
+<form onsubmit="validateForm(event)">
+        <label>Username:</label><br>
+        <input type="text" id="username" oninput="liveCheck()">
+        <p id="liveFeedback"></p>
+<label>Email:</label><br>
+        <input type="text" id="email">
+<br><br>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>

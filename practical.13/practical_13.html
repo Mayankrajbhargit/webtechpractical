@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User-defined Functions & Scope Demo</title>
+
+    <script>
+        // User-defined function
+        function showDetails() {
+            var name = "Alice";     // var → function scoped
+            let age = 21;           // let → block scoped
+            const country = "India"; // const → block scoped & cannot change
+
+            let output = "";
+            output += "<b>User Details:</b><br>";
+            output += "Name (var): " + name + "<br>";
+            output += "Age (let): " + age + "<br>";
+            output += "Country (const): " + country + "<br><br>";
+
+            // Demonstrating scope
+            if (true) {
+                var city = "Delhi";  // var escapes block
+                let pin = 110001;    // let stays inside block
+                const code = "IND";  // const stays inside block
+
+                output += "<b>Inside Block:</b><br>";
+                output += "City (var): " + city + "<br>";
+                output += "PIN (let): " + pin + "<br>";
+                output += "Code (const): " + code + "<br><br>";
+            }
+
+            output += "<b>Outside Block:</b><br>";
+            output += "City (var): " + city + "<br>"; // works (var leaks)
+            output += "PIN (let): ERROR (not accessible)<br>";
+            output += "Code (const): ERROR (not accessible)<br>";
+
+            document.getElementById("result").innerHTML = output;
+        }
+    </script>
+</head>
+<body>
+
+    <h2>User-defined Functions & JavaScript Scope (var, let, const)</h2>
+
+    <button onclick="showDetails()">Show Details</button>
+
+    <div id="result" style="margin-top:20px; font-size:18px;"></div>
+
+</body>
+</html>

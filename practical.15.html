@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DOM Manipulation Demo</title>
+    <script>
+        function changeText() {
+            document.getElementById("msg1").innerHTML = "Changed using getElementById()!";
+        }
+
+        function changeColor() {
+            document.querySelector(".box").style.backgroundColor = "yellow";
+        }
+
+        function addContent() {
+            document.querySelector("#output").innerHTML += "<br>New content added!";
+        }
+    </script>
+</head>
+<body>
+    <h2>DOM Manipulation Example</h2>
+<p id="msg1">Original Text</p>
+    <button onclick="changeText()">Change Text</button><br><br>
+<div class="box" style="width:200px;height:50px;background:lightblue;">Color Box</div>
+    <button onclick="changeColor()">Change Color</button><br><br>
+<div id="output">Initial Content</div>
+    <button onclick="addContent()">Add Content</button>
+</body>
+</html>

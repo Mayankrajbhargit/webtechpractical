@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Conditions and Loops</title>
+    <script>
+        function runDemo() {
+            let num = parseInt(document.getElementById("number").value);
+            let output = "";
+
+            // CONDITIONAL STATEMENT
+            if (num > 0) output += "Number is Positive<br>";
+            else if (num < 0) output += "Number is Negative<br>";
+            else output += "Number is Zero<br>";
+
+            // FOR LOOP
+            output += "<br><b>For Loop:</b><br>";
+            for (let i = 1; i <= 5; i++) {
+                output += "For Loop Count: " + i + "<br>";
+            }
+
+            // WHILE LOOP
+            output += "<br><b>While Loop:</b><br>";
+            let j = 1;
+            while (j <= 5) {
+                output += "While Loop Count: " + j + "<br>";
+                j++;
+            }
+
+            // DO-WHILE LOOP
+            output += "<br><b>Do-While Loop:</b><br>";
+            let k = 1;
+            do {
+                output += "Do-While Count: " + k + "<br>";
+                k++;
+            } while (k <= 5);
+
+            document.getElementById("result").innerHTML = output;
+        }
+    </script>
+</head>
+<body>
+    <h2>Conditional Statements & Loops</h2>
+
+    Enter a number: <input type="number" id="number">
+    <button onclick="runDemo()">Run</button>
+
+    <div id="result"></div>
+</body>
+</html>
